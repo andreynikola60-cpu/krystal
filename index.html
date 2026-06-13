@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кристал — продажа и установка автостёкол в Павлодаре</title>
+<meta name="description" content="Компания «Кристал» — продажа, установка и замена автомобильных стёкол в Павлодаре в день обращения. Ремонт сколов и трещин, гарантия на работу 5 лет.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Герой -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <div class="eyebrow" style="color:var(--crack)">Установка в день обращения</div>
+      <h1>Замена и установка <span>автостёкол</span> в Павлодаре</h1>
+      <p class="lead">Лобовые, боковые и задние стёкла для любых марок автомобилей, включая грузовой транспорт. Собственный склад — не нужно ждать доставку несколько дней.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="catalog.html">Подобрать стекло</a>
+        <a class="btn btn-ghost" href="#order">Оставить заявку</a>
+      </div>
+      <div class="hero-badges">
+        <div class="hero-badge"><b>40 мин</b><span>среднее время установки</span></div>
+        <div class="hero-badge"><b>5 лет</b><span>гарантия на работу</span></div>
+        <div class="hero-badge"><b>10 000+</b><span>стёкол в наличии</span></div>
+      </div>
+    </div>
+    <div>
+      <svg class="windshield" viewBox="0 0 520 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M70 60 Q260 18 450 60 L496 290 Q260 332 24 290 Z" fill="rgba(159,215,232,.14)" stroke="rgba(159,215,232,.6)" stroke-width="3"/>
+        <path d="M70 60 Q260 18 450 60 L470 170 Q260 130 50 170 Z" fill="rgba(255,255,255,.07)"/>
+        <g class="crack-anim" stroke="#9fd7e8" stroke-width="2.5" stroke-linecap="round">
+          <path d="M200 170 L240 150 L255 120 M240 150 L280 158 L310 140 M280 158 L290 195 L330 210 M240 150 L225 190 L250 215"/>
+        </g>
+        <circle cx="200" cy="170" r="6" fill="#9fd7e8"/>
+        <text x="260" y="300" text-anchor="middle" font-family="Manrope" font-size="15" font-weight="600" fill="#cfe3ee">Скол или трещина? Устраним или заменим стекло.</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- Популярные марки -->
+<section id="brands">
+  <div class="container">
+    <div class="eyebrow">Каталог</div>
+    <h2 class="section-title">Подберите стекло по марке автомобиля</h2>
+    <p class="section-sub">Выберите марку, затем модель — и вы увидите цены на стёкла с установкой. Ниже — самые популярные марки в Павлодаре.</p>
+    <div class="brand-grid" id="popularBrands" style="margin-top:36px"></div>
+    <p class="brand-note" style="margin-top:30px">
+      <a class="btn btn-primary" href="catalog.html" style="border-bottom:none">Смотреть все марки →</a>
+    </p>
+  </div>
+</section>
+
+<!-- Услуги -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="eyebrow">Что мы делаем</div>
+    <h2 class="section-title">Услуги компании «Кристал»</h2>
+    <p class="section-sub">Работаем с легковыми, коммерческими и грузовыми автомобилями. Используем профессиональные клеевые системы — машиной можно пользоваться сразу после установки.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7q9-3 18 0l2 11q-11 3-22 0z"/></svg></div>
+        <h3>Замена лобового стекла</h3>
+        <p>Снятие старого стекла, подготовка проёма, установка нового на профессиональный полиуретановый клей.</p>
+        <span class="price">установка от 15 000 ₸</span>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M4 12h16"/></svg></div>
+        <h3>Боковые и задние стёкла</h3>
+        <p>Замена дверных, форточных и задних стёкол с уборкой осколков из салона и дверей.</p>
+        <span class="price">установка от 10 000 ₸</span>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v6m0 0-3-3m3 3 3-3M5 21l4-8m10 8-4-8"/></svg></div>
+        <h3>Ремонт сколов и трещин</h3>
+        <p>Заполнение скола фотополимером останавливает рост трещины и возвращает прозрачность стеклу.</p>
+        <span class="price">от 4 000 ₸</span>
+      </div>
+      <div class="card">
+        <div class="ico"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Полировка и тонировка</h3>
+        <p>Удаление мелких царапин и затиров от дворников, тонировка по ГОСТу плёнками премиум-класса.</p>
+        <span class="price">от 8 000 ₸</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Как мы работаем -->
+<section>
+  <div class="container">
+    <div class="eyebrow">Просто и понятно</div>
+    <h2 class="section-title">Как проходит замена стекла</h2>
+    <div class="steps">
+      <div class="step">
+        <h3>Заявка</h3>
+        <p>Выбираете стекло в каталоге или оставляете заявку — менеджер уточняет детали и называет точную цену.</p>
+      </div>
+      <div class="step">
+        <h3>Запись</h3>
+        <p>Подбираем удобное время. Стекло уже на нашем складе, поэтому ждать доставку не нужно.</p>
+      </div>
+      <div class="step">
+        <h3>Установка</h3>
+        <p>Мастера меняют стекло за 40–60 минут. Вы ждёте в комфортной зоне с кофе и Wi-Fi.</p>
+      </div>
+      <div class="step">
+        <h3>Гарантия</h3>
+        <p>Выдаём гарантийный талон на 5 лет. Машиной можно пользоваться сразу после установки.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Преимущества -->
+<section class="services" id="why">
+  <div class="container">
+    <div class="eyebrow">Почему «Кристал»</div>
+    <h2 class="section-title">Замена автостёкол в день обращения</h2>
+    <div class="why-grid">
+      <div class="why">
+        <b>Установка за 40 минут</b>
+        <p>Используем только качественные материалы, благодаря этому машиной можно пользоваться сразу после установки.</p>
+      </div>
+      <div class="why">
+        <b>Гарантия 5 лет на работу</b>
+        <p>Даём официальную гарантию на установку. Принимаем все необходимые меры — вплоть до полной переустановки стекла.</p>
+      </div>
+      <div class="why">
+        <b>Комфортное ожидание</b>
+        <p>Пока устанавливают стекло, вы сможете посмотреть телевизор, выпить чашечку кофе и воспользоваться бесплатным Wi-Fi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Счётчики -->
+<section class="stats">
+  <div class="container stats-grid">
+    <div class="stat"><b data-count="12">0</b><span>лет работаем<br>в Павлодаре</span></div>
+    <div class="stat"><b data-count="8500">0</b><span>стёкол меняем<br>в год</span></div>
+    <div class="stat"><b data-count="10000">0</b><span>наименований<br>стёкол в наличии</span></div>
+    <div class="stat"><b data-count="98">0</b><span>% клиентов<br>рекомендуют нас</span></div>
+  </div>
+</section>
+
+<!-- Производители -->
+<section id="glass">
+  <div class="container">
+    <div class="eyebrow">Продукция</div>
+    <h2 class="section-title">Работаем с проверенными производителями</h2>
+    <p class="section-sub">В наличии оригинальные стёкла и качественные аналоги мировых брендов.</p>
+    <div class="glass-brands">
+      <div class="glass-brand"><b>FUYAO</b><span>Китай · OEM-поставщик</span></div>
+      <div class="glass-brand"><b>AGC</b><span>Япония · оригинал</span></div>
+      <div class="glass-brand"><b>XYG</b><span>Китай · аналог</span></div>
+      <div class="glass-brand"><b>SISECAM</b><span>Турция · аналог</span></div>
+      <div class="glass-brand"><b>KMK</b><span>Россия · аналог</span></div>
+      <div class="glass-brand"><b>SAT</b><span>собственный бренд</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Отзывы -->
+<section class="reviews">
+  <div class="container">
+    <div class="eyebrow">Отзывы</div>
+    <h2 class="section-title">Что говорят наши клиенты</h2>
+    <div class="review-grid">
+      <div class="review">
+        <div class="rstars">★★★★★</div>
+        <p>«Прилетел камень на трассе — трещина пошла через всё лобовое. Позвонил утром, к обеду уже уехал с новым стеклом. Быстро и аккуратно.»</p>
+        <div class="rwho"><div class="rava">А</div><div><b>Андрей</b><span>Toyota Camry 70</span></div></div>
+      </div>
+      <div class="review">
+        <div class="rstars">★★★★★</div>
+        <p>«Ремонтировали скол на лобовом — после ремонта его почти не видно. Сэкономила на замене, спасибо мастерам за честный совет.»</p>
+        <div class="rwho"><div class="rava">М</div><div><b>Мадина</b><span>Hyundai Tucson</span></div></div>
+      </div>
+      <div class="review">
+        <div class="rstars">★★★★★</div>
+        <p>«Меняли стекло на ГАЗели. Для рабочей машины важно не простаивать — сделали за час, дали гарантию. Рекомендую.»</p>
+        <div class="rwho"><div class="rava">С</div><div><b>Серик</b><span>ГАЗель Next</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="container">
+    <div class="eyebrow" style="text-align:center">Вопрос — ответ</div>
+    <h2 class="section-title" style="text-align:center">Частые вопросы</h2>
+    <div class="faq">
+      <details class="faq-item">
+        <summary>Можно ли ехать сразу после замены лобового стекла?</summary>
+        <div class="faq-body">Да. Мы используем быстросохнущие полиуретановые клеи, которые позволяют пользоваться автомобилем уже через 40–60 минут после установки. Единственная рекомендация — первые сутки не мыть машину под высоким давлением.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Когда скол можно отремонтировать, а когда нужна замена?</summary>
+        <div class="faq-body">Ремонт возможен, если скол меньше монеты, а трещина короче 10–15 см и не находится в зоне обзора водителя. Чем раньше обратитесь — тем выше шанс спасти стекло: со временем в скол попадает грязь и влага, и ремонт становится менее эффективным.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Стекло какого производителя лучше выбрать?</summary>
+        <div class="faq-body">Оригинал (AGC, Pilkington) — максимальное качество, но дороже. FUYAO и XYG — заводские аналоги, которые ставятся на конвейерах многих автопроизводителей: оптимальное соотношение цены и качества. Менеджер поможет подобрать вариант под ваш бюджет.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Сохранятся ли датчик дождя и обогрев?</summary>
+        <div class="faq-body">Да. Мы подбираем стекло строго под комплектацию вашего автомобиля — с датчиком дождя, обогревом, креплением зеркала и камерой, если они были в оригинале. Всё оборудование переносится и подключается при установке.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Что входит в гарантию 5 лет?</summary>
+        <div class="faq-body">Гарантия распространяется на работу: герметичность шва, отсутствие протечек и посторонних шумов. Если возникнет проблема по нашей вине — устраним бесплатно, вплоть до полной переустановки стекла.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Заявка -->
+<section class="order" id="order">
+  <div class="container order-grid">
+    <div>
+      <div class="eyebrow" style="color:#cdeefb">Заявка онлайн</div>
+      <h2 class="section-title">Рассчитаем стоимость за 15 минут</h2>
+      <p>Оставьте заявку — менеджер уточнит марку и модель автомобиля, подберёт стекло на складе и назовёт точную цену с установкой. Это бесплатно и ни к чему не обязывает.</p>
+    </div>
+    <form class="order-form" id="orderForm" onsubmit="return sendOrder(event)">
+      <div id="formFields">
+        <label for="f-name">Ваше имя</label>
+        <input id="f-name" type="text" placeholder="Например, Андрей" required>
+        <label for="f-phone">Телефон</label>
+        <input id="f-phone" type="tel" placeholder="+7 (___) ___-__-__" required>
+        <label for="f-car">Марка и модель автомобиля</label>
+        <input id="f-car" type="text" placeholder="Toyota Camry 70">
+        <label for="f-service">Услуга</label>
+        <select id="f-service">
+          <option>Замена лобового стекла</option>
+          <option>Замена бокового / заднего стекла</option>
+          <option>Ремонт скола или трещины</option>
+          <option>Полировка / тонировка</option>
+        </select>
+        <button class="btn btn-primary" type="submit">Отправить заявку</button>
+      </div>
+      <div class="form-ok" id="formOk">
+        <b>Заявка отправлена!</b>
+        <p>Менеджер «Кристал» свяжется с вами в течение 15 минут в рабочее время.</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+renderHeader("index.html");
+renderFooter();
+initCounters();
+prefillOrderForm();
+
+/* Популярные марки на главной */
+const popular = ["toyota","hyundai","kia","lada","vw","nissan","haval","chery"];
+document.getElementById("popularBrands").innerHTML = popular.map(slug => {
+  const b = CATALOG[slug];
+  return `<a class="brand-chip" href="brand.html?brand=${slug}">
+    <b>${b.name}</b><span>${b.models.length} моделей</span>
+  </a>`;
+}).join("");
+</script>
+</body>
+</html>

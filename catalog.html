@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Каталог автостёкол по маркам — Кристал, Павлодар</title>
+<meta name="description" content="Выберите марку автомобиля, чтобы узнать цены на лобовые, боковые и задние стёкла с установкой в Павлодаре.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumbs">
+      <a href="index.html">Главная</a><span class="sep">/</span>Каталог стёкол
+    </div>
+    <h1>Каталог автостёкол по маркам</h1>
+    <p>Выберите марку вашего автомобиля — на следующем шаге выберете модель и увидите цены на стёкла с установкой.</p>
+  </div>
+</div>
+
+<section style="padding-top:48px">
+  <div class="container">
+    <div class="brands-search">
+      <input type="text" id="brandSearch" placeholder="Поиск марки, например: Toyota">
+    </div>
+    <div class="brand-grid" id="brandGrid"></div>
+    <p class="brand-empty" id="brandEmpty">Марка не найдена — оставьте заявку, и мы подберём стекло вручную.</p>
+    <p class="brand-note">Не нашли марку своего автомобиля? <a onclick="openModal()">Оставьте заявку</a> — мы перезвоним и подберём стекло. В реальности на нашем складе более 10 000 наименований стёкол на любые марки, включая грузовой транспорт.</p>
+  </div>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+renderHeader("catalog.html");
+renderFooter();
+
+const grid = document.getElementById("brandGrid");
+const empty = document.getElementById("brandEmpty");
+
+function renderBrands(filter = "") {
+  const q = filter.trim().toLowerCase();
+  const entries = Object.entries(CATALOG)
+    .filter(([, b]) => b.name.toLowerCase().includes(q))
+    .sort((a, b) => a[1].name.localeCompare(b[1].name, "ru"));
+  grid.innerHTML = entries.map(([slug, b]) =>
+    `<a class="brand-chip" href="brand.html?brand=${slug}">
+      <b>${b.name}</b><span>${b.country} · ${b.models.length} моделей</span>
+    </a>`).join("");
+  empty.style.display = entries.length ? "none" : "block";
+}
+renderBrands();
+document.getElementById("brandSearch").addEventListener("input", e => renderBrands(e.target.value));
+</script>
+</body>
+</html>

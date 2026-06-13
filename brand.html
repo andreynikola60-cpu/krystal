@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Модели — Кристал, Павлодар</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumbs" id="crumbs"></div>
+    <h1 id="brandTitle">Загрузка…</h1>
+    <p id="brandSub"></p>
+  </div>
+</div>
+
+<section style="padding-top:48px">
+  <div class="container">
+    <div class="model-grid" id="modelGrid"></div>
+    <p class="brand-note">Вашей модели нет в списке? <a onclick="openModal()">Оставьте заявку</a> — подберём стекло по VIN-номеру или году выпуска.</p>
+  </div>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script>
+renderHeader("catalog.html");
+renderFooter();
+
+const slug = getParam("brand");
+const brand = CATALOG[slug];
+
+if (!brand) {
+  document.getElementById("brandTitle").textContent = "Марка не найдена";
+  document.getElementById("brandSub").textContent = "Возможно, ссылка устарела. Вернитесь в каталог и выберите марку из списка.";
+  document.getElementById("crumbs").innerHTML =
+    `<a href="index.html">Главная</a><span class="sep">/</span><a href="catalog.html">Каталог</a>`;
+  document.getElementById("modelGrid").innerHTML =
+    `<a class="btn btn-primary" href="catalog.html">← Вернуться в каталог</a>`;
+} else {
+  document.title = `Автостёкла ${brand.name} в Павлодаре — Кристал`;
+  document.getElementById("brandTitle").textContent = `Автостёкла ${brand.name}`;
+  document.getElementById("brandSub").textContent =
+    `${brand.country}. Выберите модель, чтобы увидеть цены на лобовые, боковые и задние стёкла с установкой в Павлодаре.`;
+  document.getElementById("crumbs").innerHTML =
+    `<a href="index.html">Главная</a><span class="sep">/</span><a href="catalog.html">Каталог</a><span class="sep">/</span>${brand.name}`;
+
+  document.getElementById("modelGrid").innerHTML = brand.models.map(m => {
+    const fromPrice = PRICE_BY_TIER[m.tier][0];
+    return `<a class="model-card" href="model.html?brand=${slug}&model=${m.slug}">
+      <span class="arrow">→</span>
+      <b>${brand.name} ${m.name}</b>
+      <span class="years">${m.years} г.в.</span>
+      <div class="from">лобовое от ${fmtKZT(fromPrice)}</div>
+    </a>`;
+  }).join("");
+}
+</script>
+</body>
+</html>
